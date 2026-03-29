@@ -1,6 +1,3 @@
-#! /usr/bin/python
-
-# import cac thu vien can thiet
 from picamera2 import Picamera2
 from imutils.video import FPS
 import face_recognition
@@ -47,7 +44,6 @@ while True:
     frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
     frame = cv2.flip(frame, 1)
     
-    # face_recognition (dlib) yêu cầu ảnh hệ màu RGB
     rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
 
     boxes = face_recognition.face_locations(rgb, model="hog")
