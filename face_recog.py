@@ -34,7 +34,7 @@ fps = FPS().start()
 prevTime = 0
 doorUnlock = False
 
-# NGUONG CHAP NHAN (TOLERANCE) 
+# NGUONG CHAP NHAN 
 TOLERANCE = 0.45 
 
 while True:
